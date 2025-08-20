@@ -1,0 +1,13 @@
+epochs =100
+batch_size =20
+soft_labels =False
+adv_weight =0
+d_thresh =0.8
+z_dim =100
+z_dis =norm
+model_images_save_step =1
+data =aggregates/
+device =cuda
+cube_len =32
+leak_value =0.2
+bias =False
